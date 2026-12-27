@@ -1,6 +1,6 @@
 this is file2 what the hell text and i this is gonna be 2nd commit hehe what the hello is this
 
-i do not know this is to test the pull will show coflict on my local as this line is not present on local repo
+i do not know, hope it works well this is to test the pull will show coflict on my local as this line is not present on local repo
 
 
 this is goonna amazing
