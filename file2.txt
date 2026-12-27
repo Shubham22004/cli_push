@@ -1,3 +1,3 @@
 this is file2 text and i this is gonna be 2nd commit
 
-this is to test the pull will show coflict on my local as this line is not present on local repo
+i do not know this is to test the pull will show coflict on my local as this line is not present on local repo
