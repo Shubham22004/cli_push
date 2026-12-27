@@ -1,4 +1,4 @@
-this is file2 text and i this is gonna be 2nd commit hehe what the hello is this
+this is file2 what the hell text and i this is gonna be 2nd commit hehe what the hello is this
 
 i do not know this is to test the pull will show coflict on my local as this line is not present on local repo
 
